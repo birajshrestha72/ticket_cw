@@ -1,0 +1,15 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+
+# Python/Django (if any)
+__pycache__/
+*.pyc
+db.sqlite3
+.env
+venv/
